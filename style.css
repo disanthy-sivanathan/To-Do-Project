@@ -1,0 +1,73 @@
+body{
+    
+    padding:20px;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+     height: 100vh;
+    background: url(neon-light-square-banner-glowing-frame-isolated-on-transparent-background-realistic-template-sign-vector.jpg);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.login-box{
+    background:url(blue\ wall.jpg);
+    padding: 70px;
+    width:300px;
+    border-radius: 50px;
+    box-shadow: 0 0 20px;
+    text-align: center;
+}
+
+button {
+    
+    padding: 12px;
+    background: lightpink;
+    border: none;
+    border-radius: 5px;
+    color: paleturquoise;
+    
+    cursor: pointer;
+    
+}
+
+button:hover {
+    background: #00c6ff;
+}
+
+
+#errorMsg{
+    color:red;
+    margin-top:10px;
+}
+
+/*mobile*/
+@media(max-width:480px){
+    .login-box{
+        padding:20px;
+    }
+}
+
+/*laptop*/
+@media(min-width :769px)and
+(max-width:1024px){
+    .login-box{
+        max-width:500px;
+
+    }
+}
+
+/*tablet*/
+@media(main-width:481px)and(max-width:768px){
+    .login-box{
+        max-width:450px;
+    }
+}
+
+/*destop*/
+@media(min-width:1024px){
+    .login-box{
+        max-width:550px;
+    }
+}
